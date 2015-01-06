@@ -17,18 +17,19 @@ A brush object contains a series of object properties.
 * Rotation = Brush rotation (Roll (yz-axis), Pitch (xz-axis),  Yaw (xy-axis)
 * Rotation rate = (I guess a multiplicationrate for the rotation)
 
-### Location and transforming
-The location of each vertex can be calculated by the following transformations:
-1. Mainscale
-2. Rotation.Roll
-3. Rotation.Pitch
-4. Rotation.Yaw
-5. Postscale
-6. PrePivot
-7. Location
-
 ## Model object
 The model object does not behave like descriped in Antonio Cordero's project for most Unreal Tournament maps. The only thing I could manage to find is that the 55th byte after the object properties contains an index with an object reference towards the Polys object. There are however maps with a different model which I have yet to explore.
 
 ## Polys object
 The Polys object contains the all polys of the Brush. Each poly exists of one or more vertices and the associated properties.
+
+### Location and transforming
+The location of each vertex can be calculated by the following transformations:
+
+1. Mainscale
+1. Rotation.Roll
+1. Rotation.Pitch
+1. Rotation.Yaw
+1. Postscale
+1. PrePivot
+1. Location
