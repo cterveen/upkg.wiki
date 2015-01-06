@@ -23,7 +23,7 @@ The model object does not behave like descriped in Antonio Cordero's project for
 ## Polys object
 The Polys object contains the all polys of the Brush. Each poly exists of one or more vertices and the associated properties.
 
-### Location and transforming
+# Recreating the geometry
 The location of each vertex can be calculated by the following transformations:
 
 1. Mainscale
