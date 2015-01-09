@@ -10,6 +10,16 @@ These are the formats of the different objects
 * index - export property polys  
 * 14 bytes - no idea  
 
+## Palette
+
+* objectproperties
+* index - PaletteSize
+* each PalletteSize
+    * byte - Red
+    * byte - Green
+    * byte - Blue
+    * byte - Alpha
+
 ## Polys
 
 objectproperties  
@@ -40,4 +50,19 @@ objectproperties
     * index - ilink  
     * index - ibrushpoly  
     * short - panu  
-    * short - panv  
+    * short - panv
+
+## Texture
+
+* objectproperties
+* byte - MipMapCount
+* each MipMapCount
+    * if (Version >= 63)
+        * long - WidthOffset
+    * index - MipMapSize
+    * each MipMapSize
+        * byte - MipMapValue
+    * long - width
+    * long - height
+    * byte - bitswidth
+    * byte - bitsheight
