@@ -44,8 +44,6 @@ The number of degrees to rotate can be calculated by:
 `Degrees.Roll = (Rotation.Roll / 65536) * 360 * direction`  
 The direction can be 1 or -1 and may differ between the rotators and scripts, currently I use 1 for Roll and -1 for Pitch and Yaw.
 
-RotationRate sounds like a multiplication factor
-
 ## Move
 Moving just adds the movement to the vertex coordinates.
 
