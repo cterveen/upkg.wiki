@@ -4,6 +4,77 @@ These are the formats of the different objects
 ## Brush
 * objectproperties
 
+## Mesh
+* objectproperties
+* boundingbox - Primitive.Boundingbox
+* boundingsphere - Primitive.BoundingSphere
+* if (version >61)
+    * long - Verts_Jump
+* index - Verts_Count
+* each Verts_Count
+    * long - XYZ
+* if (version > 61)
+    * long - Tris_Jump
+* index - Tris_Count
+* each Tris_Count
+    * short - VertexIndex1
+    * short - VertexIndex2
+    * short - VertexIndex3
+    * byte - VertexIndex1_U
+    * byte - VertexIndex1_V
+    * byte - VertexIndex2_U
+    * byte - VertexIndex2_V
+    * byte - VertexIndex3_U
+    * byte - VertexIndex3_V
+    * long - Flags
+    * long - TextureIndex
+* index - AnimSeqs_Count
+* each AbumSeqs_Count
+    * index - Name
+    * index - Group
+    * long - Start_Frame
+    * long - Num_Frames
+    * index - Function_Count
+    * each Function_Count
+        * long - Time
+        * index - Function
+    * float - Rate
+* long - Connects_jump
+* index - Connects_count
+* each Connects_count
+    * long - NumVerTriangles
+    * long - TriangleListOfset
+* boundingbox - BoundingBox
+* boundingsphere - BoundingSphere
+* long - VertLinks_Jump
+* index - VertLinks_Count
+* each VertLinks_Count
+    * long - VertLink
+* index - Texture_Count
+* each Texture_Count
+    * index Texture
+* index BoundingBoxes_Count
+* each BoundingBoxes_Count
+    * boundingbox - BoundingBoxes
+* index BoundingSpheres_Count
+* each BoundingSpheres_Count
+    * boundingsphre - BoundingSpheres
+* long - FrameVerts
+* long - AnimVerts
+* long - ANDFlags
+* long - ORFlags
+* vector - Scale
+* vector - Origin
+* rotator - RotOrigin
+* long - CurPoly
+* long - CurVertex
+* if version == 65
+    * float - TextureLOD?
+* if version > 65
+    * index - Texture_LOD_Count
+    * each Texture_LOD_Count
+        * float - TextureLOD
+
 ## Model
 * objectproperties  
 * 54 bytes - no idea  
@@ -22,7 +93,7 @@ These are the formats of the different objects
 
 ## Polys
 
-objectproperties  
+* objectproperties  
 * long - numPolys  
 * long - arrayLength  
 * each arrayLength  
