@@ -4,6 +4,52 @@ These are the formats of the different objects
 ## Brush
 * objectproperties
 
+## LODMesh
+LODMesh is a subclass of Mesh, so all data from Mesh is before the LODMesh data.
+
+* index - CollapsePointThus_Count
+* each CollapsePointThus_Count
+    * short - CollapsePointThus
+* index - FaceLevel_Count
+* each FaceLevel_Count
+    * short - FaceLevel
+* index - Faces_Count
+* each Faces_Count
+    * short - WedgeIndex1
+    * short - WedgeIndex2
+    * short - WedgeIndex3
+    * short - MaterialIndex_
+* index - CollapseWedgeThus_Count
+* each CollapseWedgeThus_Count
+    * word CollapseWedgeThus
+* index Wedges_Count
+* each Wedges_Count
+    * short - VertexIndex
+    * byte - S
+    * byte - T
+* index Materials_Count
+* each Materials_Count
+    * long - Flags
+    * long - TextureIndex
+* index SpecialFaces_Count
+* each SpecialFaces_Count
+    * short SpecialWedgeIndex1
+    * short SpecialWedgeIndex2
+    * short SpecialWedgeIndex3
+    * short SpecialMaterialIndex4
+* long - ModelVerts
+* long - SpecialVerts
+* float - MeshScaleMax
+* float - LODHysterisis
+* float - LODStrength
+* long - LoDMinVerts
+* float - LODMorph
+* float LODZDisplace
+* index ReMapAnimVerts_Count
+* each ReMapAnimVerts_Count
+    * short ReMapAnimVerts
+* long - OldFrameVerts
+
 ## Mesh
 * objectproperties
 * boundingbox - Primitive.Boundingbox
