@@ -1,6 +1,15 @@
 # Object formats
 These are the formats of the different objects
 
+## Contents
+[Brush](#brush)  
+[LODMesh](#lodmesh)  
+[Mesh](#mesh)  
+[Model](#model)  
+[Palette](#palette)  
+[Polys](#polys)  
+[Texture](#texture)  
+
 ## Brush
 * objectproperties
 
